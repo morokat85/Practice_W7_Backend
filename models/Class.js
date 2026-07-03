@@ -1,0 +1,14 @@
+const { DataTypes } = require("sequelize");
+const sequelize = require("../config/database.js");
+
+const Class = sequelize.define("Class", {
+    className: {
+        type: DataTypes.STRING,
+        allowNull: false
+    },
+    room: {
+        type: DataTypes.STRING
+    },
+});
+
+module.exports = Class;
